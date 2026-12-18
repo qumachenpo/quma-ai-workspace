@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>quma AI Workspace — Part I (v1.5)</title>
+<style>
+  body { font-family: Arial, sans-serif; color: #1a1a1a; line-height: 1.5; margin: 36px; font-size: 10.5pt; }
+  .kicker { font-size: 9pt; letter-spacing: 0.08em; color: #4b5563; text-transform: none; margin-bottom: 6px; }
+  h1 { font-size: 18pt; margin: 0 0 6px 0; color: #111827; }
+  .subtitle { font-size: 11pt; color: #374151; margin-bottom: 16px; }
+  .meta { background: #f3f4f6; padding: 10px 14px; border-left: 3px solid #2563eb; margin-bottom: 20px; font-size: 9.5pt; }
+  h2 { font-size: 13pt; color: #111827; border-bottom: 1px solid #d1d5db; padding-bottom: 4px; margin-top: 22px; page-break-after: avoid; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 18px 0; font-size: 9.2pt; page-break-inside: avoid; }
+  th, td { border: 1px solid #d1d5db; padding: 7px 9px; text-align: left; }
+  th { background: #f9fafb; font-weight: bold; }
+  .note { background: #fffbeb; border-left: 3px solid #d97706; padding: 10px 14px; margin: 14px 0; font-size: 9.5pt; page-break-inside: avoid; }
+  .footer { margin-top: 26px; font-size: 8.8pt; color: #6b7280; border-top: 1px solid #e5e7eb; padding-top: 10px; }
+</style>
+</head>
+<body>
+<div class="kicker">quma AI Workspace &bull; Technical Case Study &bull; Part I &bull; v1.5</div>
+<h1>From Manual &ldquo;N&rdquo; to a Supervised Closed-Loop Agent Communication</h1>
+<div class="subtitle">Trials 001&ndash;005 (Single-Loop Proof of Concept) &mdash; Author: qumachenpo</div>
+<div class="meta">
+  <strong>Project:</strong> quma AI Workspace &nbsp;|&nbsp; <strong>Operator:</strong> qumachenpo &nbsp;|&nbsp;
+  <strong>Date:</strong> December 16&ndash;17, 2026 (UTC; originally CET = UTC+1) &nbsp;|&nbsp;
+  <strong>Status:</strong> Final Release Candidate v1.5 (Proposed License: CC BY 4.0 &mdash; pending qumachenpo approval)
+</div>
+<h2>1. Objective, Scope, and Authorization Layers</h2>
+<p>This case study documents <strong>Trials 001&ndash;005</strong> (strictly separate from <code>batch-001&ndash;batch-005</code>, control <code>006</code>, and main experiment <code>007</code> in Part II). The objective was to test whether a task result and verified final report could return to the same ChatGPT coordinator thread after a scoped initial <code>PREPARE</code>.</p>
+<ul>
+  <li><strong>System and integration permissions:</strong> no changes to OS settings, application configurations, or platform security policies were identified in the reviewed records.</li>
+  <li><strong>Direct executor consent:</strong> explicit user approval inside the executor session to send specific messages; not a security bypass.</li>
+  <li><strong>Subscription usage-limit authorization:</strong> existing subscription allowances; paid API keys and extra spending remained prohibited.</li>
+  <li><strong>Experiment-specific rules:</strong> lifting the self-imposed <code>isWork=true</code> restriction in Trial 002 operated within existing allowances.</li>
+</ul>
+<h2>2. Starting Point and Session Host Behavior</h2>
+<p>On December 16, 2026, a semi-automated workflow used Slack mentions to OpenAI Dot (Norbu) and manual &ldquo;N&rdquo; reads on demand (verifying <code>1371</code>). Conflicting writer locks between IDE and Desktop sessions required releasing the active lock before native delivery.</p>
+<h2>3. Chronology of Trials 001&ndash;005 (UTC)</h2>
+<table>
+  <thead><tr><th>Trial</th><th>Scope</th><th>Key Timestamps (UTC)</th><th>Outcome</th></tr></thead>
+  <tbody>
+    <tr><td>001 (comm-001)</td><td>Direct Codex Desktop &rarr; ChatGPT</td><td>Proposed 19:07:55.343; turn start 19:08:16.876; arrival 19:08:36.490</td><td>PASS (single leg)</td></tr>
+    <tr><td>002 (loop-002, K7M4)</td><td>Slack &rarr; Norbu &rarr; Codex &rarr; ChatGPT &rarr; ACK</td><td>REQUEST 19:12:44.193; Work STOP 19:13:31.501; RETRY 19:17:58.362; consent STOP 19:19:07.315</td><td>BLOCKED (2 stops)</td></tr>
+    <tr><td>003 (loop-003, A7K9)</td><td>PREPARE &rarr; READY &rarr; REQUEST &rarr; RESULT &rarr; ACK</td><td>REQUEST 19:23:11.918; supplement 19:26:15.212; ACK 19:27:40.727 (268.81 s / 85.51 s)</td><td>PARTIAL</td></tr>
+    <tr><td>004 (loop-004, B8R2)</td><td>PREPARE (2 sends) &rarr; ACK</td><td>REQUEST 19:30:01.169; RESULT 19:31:13.461; ACK 19:31:22.608 (81.44 s)</td><td>PASS (to ACK)</td></tr>
+    <tr><td>005 (loop-005, C9T3)</td><td>PREPARE (3 sends) &rarr; ACK &rarr; FINAL &rarr; CLOSED</td><td>REQUEST 19:35:46.981; RESULT 19:36:48.247; ACK 19:36:57.400; FINAL 19:38:12.741 (145.76 s)</td><td>CONDITIONAL PASS (retained session state)</td></tr>
+  </tbody>
+</table>
+<div class="note"><strong>Methodological Note:</strong> Returning a message to the same thread does not constitute full autonomy. Metadata records <code>isWork=true</code> for the historical target conversation; operator-reported <code>Gering</code> and Codex <code>low</code> settings do not prove zero marginal cost.</div>
+<h2>4. Authors and Contributions</h2>
+<p><strong>qumachenpo:</strong> concept, route selection, separation of author/intermediary/consent, and approvals. <strong>ChatGPT:</strong> command drafting and conditional <code>PREPARE</code> wording. <strong>OpenAI Dot (Norbu):</strong> Slack intake, delegations, and checks. <strong>Codex Desktop:</strong> native execution and delivery confirmation. <strong>Gemini:</strong> editorial synthesis.</p>
+<div class="footer">quma AI Workspace &bull; qumachenpo &bull; Part I v1.5 &bull; Proposed License: CC BY 4.0 (pending qumachenpo approval)</div>
+</body>
+</html>

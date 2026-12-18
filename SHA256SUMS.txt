@@ -1,0 +1,6 @@
+0056e8d4c7cf8391552643e5e215f7487cf2794eea2e45c8e657534417b50825  CHANGELOG-v1.5.md
+93f6b263eb2e1471d3c6238e8473a16a345a1cf155b67f115ef75ebc6581d832  anonymized-evidence-annex-v1.5.md
+3ce81e92c1d8d876fd8b7545ab4957ccb859f3523ea0ee873594d094855fa8ec  part-1-manual-n-to-closed-loop-v1.5-en.html
+f3b23fcba727f067409552f07f7645dbfdabe220791ede923e8a3490bad7ea2b  part-1-manual-n-to-closed-loop-v1.5-en.pdf
+46cded8b83a6fd355bf0cf9b8aab9aad237b480fe7864ae7b022bb3d7e188fc6  part-2-five-rounds-001-007-v1.5-en.html
+45631870a478d11de9c6b223812f7f978ad23fa37a39a5ebb105698c9c61ef1b  part-2-five-rounds-001-007-v1.5-en.pdf
