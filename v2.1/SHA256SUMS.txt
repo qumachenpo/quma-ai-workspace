@@ -1,0 +1,5 @@
+6277d840b01336124a76b32f37c28551f95b1d31a6bd14386ac0868a363067a3  quma-ai-workspace-case-study-27-rounds-v2.1-en.pdf
+9967a9e9df0fdd55fecee65a948d6c2a56e4b4649f4bc3ecc925daab2ef73f81  quma-ai-workspace-case-study-27-rounds-v2.1-en.html
+7dde710005c5f8960ef68bcafd7af352d2c6a6ea5dffdbf1d734e79579822d73  quma-ai-workspace-case-study-27-rounds-v2.1-en.md
+d2990b7b696e021f45bc35e29f92ca3d2b62c963aa6c39eb6e08b7d122b7e14e  README.md
+66e0718035d1d7f7ed1ba868b8342b7dcf12b549e6a975407c6f757772bbd1b9  CHANGELOG.md
