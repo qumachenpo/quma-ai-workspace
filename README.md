@@ -1,4 +1,5 @@
 # quma AI Workspace — AI agent communication case study
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25457298.svg)](https://doi.org/10.5281/zenodo.25457298)
 
 ## Latest release — v2.1 (December 20, 2026)
 
