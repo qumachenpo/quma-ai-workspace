@@ -1,5 +1,28 @@
 # quma AI Workspace — AI agent communication case study
 
+## Latest release — v2.1 (December 20, 2026)
+
+### An Unbroken Line of Transmission
+
+An empirical case study documenting 27 consecutive multi-agent communication rounds across ChatGPT, Slack, Norbu (OpenAI Dot), and Codex Desktop, with no observed operator intervention after START.
+
+- 27/27 completed communication rounds.
+- Five AI-assisted audits and subsequent cross-reviews.
+- Complete record of all 27 questions and answers.
+- Analysis of communication interruptions, authorization mechanisms, and token consumption.
+- Documented methodological limitations and open research questions.
+
+The results demonstrate feasibility in the observed configuration. Long-term reliability and automatic recovery after communication failures remain unverified.
+
+**Available under the CC BY 4.0 license.**
+
+[Read the complete case study](https://github.com/qumachenpo/quma-ai-workspace/tree/main/v2.1) · [PDF](./v2.1/quma-ai-workspace-case-study-27-rounds-v2.1-en.pdf) · [Markdown](./v2.1/quma-ai-workspace-case-study-27-rounds-v2.1-en.md) · [HTML source](./v2.1/quma-ai-workspace-case-study-27-rounds-v2.1-en.html)
+
+---
+
+## Previous release — v1.5 (December 18, 2026)
+
+
 **Author:** qumachenpo  
 **Release:** v1.5 (English)  
 **Experiment dates:** December 16–18, 2026
